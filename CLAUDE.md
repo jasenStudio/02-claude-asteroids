@@ -28,6 +28,6 @@ Verify behavior changes by playing the game in a browser.
 ## Conventions
 
 - Code comments, on-screen text and README are in Spanish.
-- The README mentions power-ups and a "shooting star" asteroid type; neither is implemented in `game.js`.
+- The only power-up is the triple shot (`PowerUp` class, at most one spawn per level). The README also mentions a "shooting star" asteroid type, which is not implemented in `game.js`.
 
 
